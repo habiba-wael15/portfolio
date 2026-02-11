@@ -1,0 +1,175 @@
+ /* ================= BODY ================= */
+body {
+    font-family: Arial, sans-serif;
+    padding-top: 70px;
+    background-color: #0d1117;
+    color: #e6edf3;
+}
+
+/* ================= SECTIONS ================= */
+section {
+    padding: 60px 0;
+}
+
+/* ================= HERO ================= */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(180deg, #0d1117, #161b22);
+    text-align: center;
+}
+
+/* HERO TEXT */
+.hero-title {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.hero-subtitle {
+    color: #8b949e;
+    font-size: 1.2rem;
+}
+
+.hero-tagline {
+    color: #9da5b4;
+    margin-top: 10px;
+}
+
+/* NAME HIGHLIGHT */
+.highlight {
+    color: #58a6ff;
+}
+
+/* ================= TECH STACK ================= */
+.tech-stack {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.tech-stack span {
+    background: #161b22;
+    border: 1px solid #30363d;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+/* ================= SOCIAL ICONS ================= */
+.hero-icons,
+.contact-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.social-icon {
+    width: 50px;
+    height: 50px;
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #58a6ff;
+    font-size: 22px;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 18px rgba(88,166,255,0.5);
+}
+
+/* ================= BUTTON HOVER ================= */
+.btn-outline-light:hover {
+    background-color: white;
+    color: black;
+}
+
+.btn-outline-info:hover {
+    background-color: #0dcaf0;
+}
+
+/* ================= SKILLS ================= */
+/* ===== Skills Section New Design ===== */
+.skills-section {
+    text-align: center;
+}
+
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.skills-grid span {
+    background: #161b22;
+    border: 1px solid #30363d;
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.skills-grid span:hover {
+    border-color: #58a6ff;
+    box-shadow: 0 0 10px rgba(88,166,255,0.4);
+    transform: translateY(-3px);
+}
+
+
+/* ================= PROJECT CARDS ================= */
+.project-card {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px rgba(88,166,255,0.2);
+}
+
+.project-card img {
+    height: 200px;
+    object-fit: cover;
+}
+/* ===== Contact Section New ===== */
+.contact-section {
+    background: #0d1117;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.contact-text {
+    color: #8b949e;
+    margin-bottom: 25px;
+}
+
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+
+    .hero-title {
+        font-size: 2.2rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+
+    .social-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 20px;
+    }
+
+}
